@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Zahid Ali 👋
 
-<!--
-**z4hida1i/z4hida1i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I write software. Mostly backend stuff, system tools, and web apps.
 
-Here are some ideas to get you started:
+I've been doing this for a couple of years. I started by building and selling a PC optimizer app on my own. Then I got a job where I built a trading system that runs on hundreds of accounts at once.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I pick things up fast and I use AI tools to ship faster.
+
+**What I've done:**
+
+At Inspired Analyst (Feb 2026 - now) - I built their trading system. It runs on hundreds of live user accounts and trades automatically. I also worked on the web integrations.
+
+On my own (Mar 2024 - Mar 2025) - I made a Windows PC optimizer in C++ and C#. Sold it myself with a free version. Got to about 100 users.
+
+**I use:**
+Python, C++, C#, JavaScript, TypeScript
+
+**LinkedIn:**
+https://www.linkedin.com/in/z4hida1i/
